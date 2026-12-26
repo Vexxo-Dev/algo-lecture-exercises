@@ -13,3 +13,23 @@ Python solutions for the exercises found in the course lecture slides
 - `solutions/informed_search.py` - Greedy best-first, A*, 8-puzzle heuristics
 
 Run any file with `python solutions/<file>.py`.
+
+## Projects
+
+One project per lecture, each runnable standalone.
+
+- `projects/project1_insertion_sort.py` - insertion sort empirical analysis (best/average/worst cases)
+- `projects/project2_hybrid_sort.py` - hybrid merge sort benchmark (cutoff threshold tuning)
+- `projects/project3_task_scheduler.py` - priority task scheduler with a max-heap and aging
+- `projects/project4_greedy_activity.py` - greedy activity selection (earliest finish first)
+- `projects/project5_campus_network.py` - campus network: MST (Kruskal) + shortest paths (Dijkstra)
+- `projects/project6_informed_8puzzle.py` - 8-puzzle solved with A* (h1, h2)
+
+Run any file with `python projects/<file>.py`.
+
+## Reports
+
+
+
+- `reports/Report (1).pdf`
+- `reports/Report (2).pdf`
