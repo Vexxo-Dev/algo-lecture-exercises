@@ -1,0 +1,336 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+>>
+endobj
+2 0 obj
+<<
+/Count 2
+/Kids [ 3 0 R 8 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+4 0 obj
+<<
+/Length 5859
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 68.3622 764.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (Full Name: Yassin Ahmed Amin Abbas Gaffer Abbas) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 748.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (Student ID: 241166) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 720.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 6 Tm /F2 16 Tf 22 TL (Fifth Project) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 708.1969 cm
+Q
+q
+1 0 0 1 68.3622 693.6969 cm
+q
+BT 1 0 0 1 0 4 Tm 14.5 TL /F1 10.5 Tf 0 0 0 rg (Context & Project Goal:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 619.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 62 Tm /F1 10.5 Tf 14.5 TL (Architecting an efficient university campus network involves modeling the infrastructure as a) Tj T* (weighted, undirected graph $G = \(V, E\)$, where the $V = 6$ vertices correspond to campus) Tj T* (facilities \(`A`: Server Room, `B`: Lab 1, `C`: Lab 2, `D`: Hall 1, `E`: Hall 2, `F`: Library\) and edge) Tj T* (weights denote physical cabling expenses. This project addresses two core graph optimization) Tj T* (objectives:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 588.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.5 Tm /F1 10.5 Tf 14.5 TL (5. Minimum Spanning Tree \(MST\): Link all $V = 6$ buildings using exactly $V - 1 = 5$ cycle-free) Tj T* (connections at the lowest possible cumulative cable cost via Kruskal's algorithm.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 557.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 18.5 Tm /F1 10.5 Tf 14.5 TL (6. Single-Source Shortest Paths: Compute the lowest-latency routing paths originating from the) Tj T* (central Server Room \(`A`\) to all remaining campus buildings via Dijkstra's algorithm.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 540.6969 cm
+q
+BT 1 0 0 1 0 4 Tm 14.5 TL /F1 10.5 Tf 0 0 0 rg (7. Algorithmic Paradigms & Complexity Evaluation:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 530.6969 cm
+Q
+q
+1 0 0 1 68.3622 516.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (* Kruskal's Algorithm \(Minimum Spanning Tree\):) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 485.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 18.5 Tm /F1 10.5 Tf 14.5 TL (* Selection Criterion: Iteratively add the lowest-weight edge available globally that does not) Tj T* (introduce a cycle into the growing forest.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 468.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 4 Tm /F1 10.5 Tf 14.5 TL (* Theoretical Foundation: Correctness is formally established by the Cut Property.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 423.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 33 Tm /F1 10.5 Tf 14.5 TL (* Cycle Prevention: Managed through a Disjoint Set Union \(DSU\) structure utilizing Path) Tj T* -0.121532 Tw (Compression and Union by Rank, yielding near-constant amortized lookup/merge operations of) Tj T* 0 Tw ($O\(\\alpha\(V\)\)$.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 392.1969 cm
+q
+BT 1 0 0 1 18 18.5 Tm 14.5 TL /F1 10.5 Tf 0 0 0 rg (* Runtime & Memory: Runs in $O\(E \\log E\) = O\(E \\log V\)$ time \(governed by initial edge) Tj T* (sorting\) and requires $O\(V + E\)$ space.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 375.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (* Dijkstra's Algorithm \(Shortest Path Tree\):) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 344.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 18.5 Tm /F1 10.5 Tf 14.5 TL (* Selection Criterion: Repeatedly finalize the unvisited vertex with the smallest tentative) Tj T* (distance from the source and relax all adjacent edges.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 313.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 18.5 Tm /F1 10.5 Tf 14.5 TL (* Theoretical Foundation: Guaranteed optimal provided all edge weights remain non-negative) Tj T* (\($w\(u, v\) \\ge 0$\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 282.6969 cm
+q
+BT 1 0 0 1 18 18.5 Tm 14.5 TL /F1 10.5 Tf 0 0 0 rg (* Runtime & Memory: Achieves $O\(\(V + E\) \\log V\)$ time when backed by a binary Min-Heap) Tj T* (priority queue, with $O\(V + E\)$ auxiliary space.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 272.6969 cm
+Q
+q
+1 0 0 1 68.3622 258.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (3. Experimental Outputs on Campus Topology \($V = 6, E = 9$\):) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 248.1969 cm
+Q
+q
+1 0 0 1 68.3622 233.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (* A\) Selected MST Links \(Kruskal's Execution\):) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 217.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 4 Tm /F1 10.5 Tf 14.5 TL (* Iteration 1: Edge `B - C` \(Weight: 2\) $\\rightarrow$ Cumulative Cost: 2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 200.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 4 Tm /F1 10.5 Tf 14.5 TL (* Iteration 2: Edge `D - E` \(Weight: 2\) $\\rightarrow$ Cumulative Cost: 4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 184.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 4 Tm /F1 10.5 Tf 14.5 TL (* Iteration 3: Edge `A - C` \(Weight: 3\) $\\rightarrow$ Cumulative Cost: 7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 167.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 4 Tm /F1 10.5 Tf 14.5 TL (* Iteration 4: Edge `E - F` \(Weight: 3\) $\\rightarrow$ Cumulative Cost: 10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 151.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 4 Tm /F1 10.5 Tf 14.5 TL (* Iteration 5: Edge `A - B` \(Weight: 4\) $\\rightarrow$ Rejected \(forms closed loop `A-B-C`\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 134.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 4 Tm /F1 10.5 Tf 14.5 TL (* Iteration 6: Edge `C - D` \(Weight: 5\) $\\rightarrow$ Cumulative Cost: 15) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 118.1969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 4 Tm /F1 10.5 Tf 14.5 TL (* Final Result: Total MST Wiring Cost = 15 units across 5 cables.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 101.6969 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 10.5 Tf 14.5 TL (* B\) Minimum-Latency Routes from Server Room \(`A`\) \(Dijkstra's Execution\):) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 85.19685 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 4 Tm /F1 10.5 Tf 14.5 TL (* To `A`: Total Cost = 0 | Route: `A`) Tj T* ET
+Q
+Q
+q
+1 0 0 1 68.3622 68.69685 cm
+q
+0 0 0 rg
+BT 1 0 0 1 18 4 Tm /F1 10.5 Tf 14.5 TL (* To `B`: Total Cost = 4 | Route: `A` $\\rightarrow$ `B`) Tj T* ET
+Q
+Q
+ 
+
+endstream
+endobj
+5 0 obj
+<<
+/F1 6 0 R
+/F2 7 0 R
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/Contents 9 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+9 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 754
+>>
+stream
+GatU/bAQ&g&A7ljjq+mpOJn<aMB/@Fk&kAjD$9LjK5$4/(e^Ys;K3HDj1D[.-*WRoD'2(SE]H3;4,OTt's6o:"O7[.\rI?pON\:GJcV#R>U>r5S`m=6*X2MPf>D;b#i]hdVIQtPY'*Oj+b39u1]e[Nf779`I"WJcaR0WQNTnFSN1Q%E\Brgc1]$m+n%*]%%+?k.*)%\KB";EkkiIB!5=BOIjN)E=7b8$\#,<;e0<`Q9?DDq]G*Xc<5d_]IhnlF2W_rO5>^)L:hEX:6pX>0mT']l">jj)nRt?,gd,!QihCgK&5Da`,s"o0?ZY,`Eou&a,TBk?9K^KtuD-`IO2#)TS/Hf:``h)R/2*C9nYroraHI_J*m;fETdmgp][)eY4_HQ0GaccS2ouoHqF&s:]VG^A_hm6J5^p:L9AqW\oUk25i[Ba`i<YtK3WO,DMmTRYrE(b$`<,6'BOD.bJ!'bL,#^eM;?*N=`IA4#Z+<Q9WoLY-ZDV,U=nZ*9PQ)jX^drqu2;bF%u/uKWL,].U'<jfnO)am'C8ih<X96muh2"jPf8k\8@S3C)h[.%=e,lquI81dC^=G+03jf7.=0_`F\9^-oP[5B=E/W=("h_;X(1ZLu!H,EO+lVT>`'Q9XY.fHdf.l88l:XjTSW23JE$'nJm[LlY-Uoc#cl!Gqd.7hQ<mc[k(HMY0I%Zc_c=Q':/m4tRBLl*'Z^ThWm8h$9mh"m\>2&C,)9d%fCLpE9`<ol6l8i\q^!!,[OfD~>
+endstream
+endobj
+10 0 obj
+<<
+/Author (Moaz Abdelrahman Abdelwahed Elmetwally Elkersh)
+/CreationDate (D\07220261215123740\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261215123740\05300\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Fifth Project)
+/Trapped /False
+>>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000148 00000 n 
+0000000347 00000 n 
+0000006258 00000 n 
+0000006299 00000 n 
+0000006406 00000 n 
+0000006518 00000 n 
+0000006717 00000 n 
+0000007562 00000 n 
+trailer
+<<
+/Size 11
+/Root 1 0 R
+/Info 10 0 R
+/ID [ <ef7c5c518dd9b1a259ef08f87f85b729> <ef7c5c518dd9b1a259ef08f87f85b729> ]
+>>
+startxref
+7912
+%%EOF
